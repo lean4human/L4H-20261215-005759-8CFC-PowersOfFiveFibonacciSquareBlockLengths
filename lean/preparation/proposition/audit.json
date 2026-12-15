@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a equal to 0 the length is 1 and the claim is trivial; for a equal to 1 the block at index 1 has square sum 40, divisible by 5.",
+      "clause": "source-claim",
+      "conclusion": "hasBlock of 5 to the a: some block of that many consecutive Fibonacci numbers starting at a positive index has square sum divisible by 5 to the a.",
+      "definitions": "fibBlock i k is the sum of the squares of the k Fibonacci numbers starting at index i, and hasBlock k says k is positive and divides such a sum for some starting index at least one, which is the qualifying block of the entry. The length is the natural power 5 to the a.",
+      "dependencies": "Nat.fib and finite sums from Mathlib. The proof uses the five adic valuation of Fibonacci numbers and the endpoint identity of line 6.",
+      "hypotheses": "No hypothesis beyond the exponent being a natural number, matching the entry, which lists all powers of five without restriction.",
+      "nonvacuity": "Every exponent gives a genuine instance of growing length, and the witness at index 1 is valid for all of them by the valuation of Fibonacci numbers.",
+      "quantifiers": "Universal over the exponent a with an existential starting index inside hasBlock, matching all powers of 5, A000351, which starts at 5 to the 0.",
+      "scope_and_credit": "The target covers the powers of five only. The source and credit name Ctibor O. Zizka as author of revision 15, which matches the author line of the entry; the edition gives no proof, so no prior solution role is needed.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0956c0223f1d571ea2dfadadb65880b093465ce883b82473bdf3e1a07a710287",
+  "repository": "lean4human/L4H-20261215-005759-8CFC-PowersOfFiveFibonacciSquareBlockLengths",
+  "reviewer_operation": "site-review-Q8Bt5NvQgB2nsOsNjuvqy9qkn5_TuCV8JUTHQ1kT8WQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line 8 continues with one clause: every power of five is a member. The Lean target states hasBlock for 5 to the a for every natural exponent a.",
+  "source_digest": "2601755edbb1f56554c1fdc7970f562e56d801be7751126d3a27116766df6d68",
+  "target_id": "proposition"
+}
