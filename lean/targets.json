@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-005759-8CFC-PowersOfFiveFibonacciSquareBlockLengths",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5f763c1b06be3e910887a1ccf741182bd18766cc256544443d14d6f330b2bac1",
+      "source": {
+        "revision": "8b37d43d46d4149a49101511f6203c14e59922ea",
+        "path": "README.md",
+        "sha256": "2601755edbb1f56554c1fdc7970f562e56d801be7751126d3a27116766df6d68",
+        "authors": [
+          "Ctibor O. Zizka"
+        ],
+        "locator": "Powers of five, line 8",
+        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $a\\ge0$ there is an $i\\ge1$ such that $5^a\\mid\\sum_{j=0}^{5^a-1} F_{i+j}^2$.",
+          "title": "Powers of five admitting divisible Fibonacci square sums",
+          "value": "This is the exceptional base in the separate prime power conjecture."
+        },
+        "zh": {
+          "statement": "对每个整数 $a\\ge0$，存在 $i\\ge1$ 使 $5^a\\mid\\sum_{j=0}^{5^a-1}F_{i+j}^2$。",
+          "title": "五的幂作为斐波那契平方和的整除长度",
+          "value": "这条断言给出了素数幂猜想中排除底数五的依据。"
+        }
+      }
+    }
+  }
 }
