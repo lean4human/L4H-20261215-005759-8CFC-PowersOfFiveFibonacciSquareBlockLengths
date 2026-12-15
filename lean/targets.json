@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5f763c1b06be3e910887a1ccf741182bd18766cc256544443d14d6f330b2bac1",
-      "source": {
-        "revision": "8b37d43d46d4149a49101511f6203c14e59922ea",
-        "path": "README.md",
-        "sha256": "2601755edbb1f56554c1fdc7970f562e56d801be7751126d3a27116766df6d68",
-        "authors": [
-          "Ctibor O. Zizka"
-        ],
-        "locator": "Powers of five, line 8",
-        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $a\\ge0$ there is an $i\\ge1$ such that $5^a\\mid\\sum_{j=0}^{5^a-1} F_{i+j}^2$.",
@@ -35,7 +23,43 @@
           "title": "五的幂作为斐波那契平方和的整除长度",
           "value": "这条断言给出了素数幂猜想中排除底数五的依据。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Exponent zero gives length one. Exponent one gives the prime five.",
+        "correspondence": {
+          "conclusion": "For every integer $a\\ge0$ there is an $i\\ge1$ such that $5^a\\mid\\sum_{j=0}^{5^a-1} F_{i+j}^2$.",
+          "correspondence": "All exponents occur, with a separate witness allowed at each exponent.",
+          "definitions": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "hypotheses": "Let $F_0=0$, $F_1=1$ and $F_{j+2}=F_{j+1}+F_j$. A qualifying block has positive length $k$, starts at $i\\ge1$ and satisfies $k\\mid\\sum_{j=0}^{k-1}F_{i+j}^2$.",
+          "reviewer": "site-review-Q8Bt5NvQgB2nsOsNjuvqy9qkn5_TuCV8JUTHQ1kT8WQ",
+          "scope": "Powers of five, line 8",
+          "source_statement": "all powers of 5 (A000351)"
+        },
+        "dependencies": "The Fibonacci recurrence, sums over finite ranges, natural divisibility and modular residues.",
+        "domains": "Natural Fibonacci indices and positive block lengths. Finite sums use offsets starting at zero.",
+        "evidence": {
+          "audit_sha256": "c3bfb0620dba5adbdcc9d0de3b8784fdddd2443794147d22e9560e02232d63fb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0956c0223f1d571ea2dfadadb65880b093465ce883b82473bdf3e1a07a710287"
+        },
+        "nonvacuity": "The block starting at the first index with length two has two unit terms. Length four supplies a test of exclusion.",
+        "preparer": "site-publication-8b37d43d46d4149a49101511f6203c14e59922ea",
+        "reviewer": "site-review-Q8Bt5NvQgB2nsOsNjuvqy9qkn5_TuCV8JUTHQ1kT8WQ",
+        "source_sha256": "2601755edbb1f56554c1fdc7970f562e56d801be7751126d3a27116766df6d68",
+        "target_digest": "5f763c1b06be3e910887a1ccf741182bd18766cc256544443d14d6f330b2bac1"
+      },
+      "source": {
+        "authors": [
+          "Ctibor O. Zizka"
+        ],
+        "locator": "Powers of five, line 8",
+        "path": "README.md",
+        "prior_credit": "OEIS A403235, revision fifteen, December 2026. The entry lists Ctibor O. Zizka as its author.",
+        "revision": "8b37d43d46d4149a49101511f6203c14e59922ea",
+        "sha256": "2601755edbb1f56554c1fdc7970f562e56d801be7751126d3a27116766df6d68"
+      },
+      "state": "ready",
+      "target_digest": "5f763c1b06be3e910887a1ccf741182bd18766cc256544443d14d6f330b2bac1"
     }
   }
 }
